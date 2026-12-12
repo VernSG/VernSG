@@ -6,6 +6,9 @@
 > ↳ <a href="https://github.com/filamentphp/filament/pull/19982">#19982</a> Fix overlay parent action modal reopening  
 > ↳ <a href="https://github.com/filamentphp/filament/pull/19907">#19907</a> Update Indonesian translations
 
+> **[composer/composer](https://github.com/composer/composer)**  
+> ↳ <a href="https://github.com/composer/composer/pull/13233">#13233</a> Tar: Align top-level entry detection with Zip and ArchiveDownloader
+
 > **[livewire/livewire](https://github.com/livewire/livewire)**  
 > ↳ <a href="https://github.com/livewire/livewire/pull/10338">#10338</a> [4.x] Fix SFC island imports
 
